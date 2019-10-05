@@ -22,12 +22,16 @@ Neil created a document to check progress. Trevor created createTable, insertFro
 Trevor created delete, union, rename and product. Gannon refactored Dbms for easier usage. 
 
 ## Oct 2nd
-
+Gannon fixed merge conflicts and added unit tests for Dbms. Trevor added documentation and merged. Neil worked on ShuntingYard to implement post-fix stack. 
 
 ## Oct 3rd
-Trevor developed psuedocode for the Condition object and for the evaluate function in ShuntingYard.java. Gannon implemented the skeleton code for Condition. Neil updated grammar by adding new lexer rules for shunting yard.   
+Trevor developed psuedocode for the Condition object and for the evaluate function in ShuntingYard.java.  Neil pushed fixed ShuntingYard. Gannon implemented the skeleton code for Condition in ShuntingYard. Neil also updated grammar by adding new lexer rules for shunting yard.
 ## Oct 4th
 ### Final day of Phase 2
-Gannon and Neil implemented Condition object for shunting yard algorithm. Full team worked on unit testing and debugging delete, product, difference, update, show. Trevor fixed insert from relation.  
+Gannon and Neil implemented Condition object for shunting yard algorithm. Full team worked on unit testing and debugging delete, product, difference, update, show functions. Trevor fixed insert from relation.  
 
 ## Team member contributions
+Neil: 
+Gannon: 
+Henry: 
+Trevor: 
