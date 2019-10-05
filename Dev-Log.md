@@ -33,6 +33,6 @@ Gannon and Neil implemented Condition object for shunting yard algorithm. Neil a
 
 ## Team member contributions
 - **Neil**: Developed the grammar and ShuntingYard algorithm. 
-- **Gannon**: Setup project & git repository, developed entirety of SqlBaseListener & Main, outlined major classes(IDbms/Dbms) organized & reviewed major structural changes/additions(TableRootNode, RowNode). Implemented converting ShuntingYard stack to Condition object. Implemented Update & Delete. 
+- **Gannon**: Setup project & git repository, developed entirety of SqlBaseListener & Main, outlined major classes(IDbms/Dbms, Types, ) organized & reviewed major structural changes/additions(TableRootNode, RowNode). Implemented converting ShuntingYard stack to Condition object. Implemented Update & Delete. 
 - **Henry**: Implemented Show
-- **Trevor**: Implemented CreateTable, Insert From Relation & Value, Select, Product, Difference, Union, Projection. Outline Condition object & evaluate function. 
+- **Trevor**: Implemented CreateTable, Insert From Relation & Value, Select, Product, Difference, Union, Projection. Outline Condition object & evaluate function. Created Attribute, TableRootNode, RowNode. 
