@@ -7,7 +7,7 @@ Gannon created the project and setup the project and Git repository, added the A
 Gannon outlined basic grammar and added JUnit jar for unit testing.
 
 ## Sept 27th
-Neil worked on implementing the full grammar and pushed batch 0. Gannon cleaned out unnecessary files from project repository and created Main, DBMS and SQLBaseListener classes. Gannon also added ParserTests for unit testing the parse tree. 
+Neil worked on implementing the full grammar and pushed batch 0. Gannon cleaned out unnecessary files from project repository. Gannon created Main and implemented file parsing. Gannon created outline for DBMS and SQLBaseListener classes. Gannon also added ParserTests for unit testing the parse tree. 
 
 ## Sept 28th
 Neil pushed updated grammar up to Batch 5.
