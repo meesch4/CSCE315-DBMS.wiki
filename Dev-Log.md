@@ -32,7 +32,7 @@ Trevor developed psuedocode for the Condition object and for the evaluate functi
 Gannon and Neil implemented Condition object for shunting yard algorithm. Neil added new lexer rules for parentheses. Full team worked on unit testing and debugging delete, product, difference, update, show functions. Trevor fixed insert from relation. Neil wrote the development log. 
 
 ## Team member contributions
-- Neil: Developed the grammar and ShuntingYard algorithm. 
-- Gannon: Setup project & git repository, developed entirety of SqlBaseListener & Main, outlined major classes(IDbms/Dbms) organized & reviewed major structural changes/additions(TableRootNode, RowNode). Implemented converting ShuntingYard stack to Condition object. Implemented Update & Delete. 
-- Henry: Implemented Show
-- Trevor: Implemented CreateTable, Insert From Relation & Value, Select, Product, Difference, 
+- **Neil**: Developed the grammar and ShuntingYard algorithm. 
+- **Gannon**: Setup project & git repository, developed entirety of SqlBaseListener & Main, outlined major classes(IDbms/Dbms) organized & reviewed major structural changes/additions(TableRootNode, RowNode). Implemented converting ShuntingYard stack to Condition object. Implemented Update & Delete. 
+- **Henry**: Implemented Show
+- **Trevor**: Implemented CreateTable, Insert From Relation & Value, Select, Product, Difference, Union, Projection. Outline Condition object & evaluate function. 
