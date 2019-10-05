@@ -12,7 +12,7 @@ Neil worked on implementing the full grammar and pushed batch 0. Gannon cleaned 
 Neil pushed updated grammar up to Batch 5.
 
 ## Sept 29th
-Neil pushed the completed grammar. Gannon added Table and Row objects to DBMS 
+Neil pushed the completed grammar. Gannon removed unnecessary files and updated SQLBaseListener and Dbms. Trevor added basic tree structure to Dbms.
 
 ## Sept 30th
 
