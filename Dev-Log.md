@@ -29,7 +29,7 @@ Trevor developed psuedocode for the Condition object and for the evaluate functi
 
 ## Oct 4th
 ### Final day of Phase 2
-Gannon and Neil implemented Condition object for shunting yard algorithm. Neil added new lexer rules for parentheses. Full team worked on unit testing and debugging delete, product, difference, update, show functions. Trevor fixed insert from relation. Neil wrote the development log. 
+Gannon and Neil implemented Condition object for shunting yard algorithm. Neil added new lexer rules for parentheses. Full team worked on unit testing and debugging delete, product, difference, update, show functions. Trevor fixed insert from relation. Neil & Gannon wrote the development log. 
 
 ## Team member contributions
 - **Neil**: Developed the grammar and ShuntingYard algorithm. 
