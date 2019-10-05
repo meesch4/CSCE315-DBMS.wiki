@@ -28,10 +28,10 @@ Gannon fixed merge conflicts and added unit tests for Dbms. Trevor added documen
 Trevor developed psuedocode for the Condition object and for the evaluate function in ShuntingYard.java.  Neil pushed fixed ShuntingYard. Gannon implemented the skeleton code for Condition in ShuntingYard. Neil also updated grammar by adding new lexer rules for shunting yard.
 ## Oct 4th
 ### Final day of Phase 2
-Gannon and Neil implemented Condition object for shunting yard algorithm. Full team worked on unit testing and debugging delete, product, difference, update, show functions. Trevor fixed insert from relation.  
+Gannon and Neil implemented Condition object for shunting yard algorithm. Neil added new lexer rules for parentheses. Full team worked on unit testing and debugging delete, product, difference, update, show functions. Trevor fixed insert from relation.  
 
 ## Team member contributions
-Neil: 
+Neil: Developed the grammar and ShuntingYard algorithm. 
 Gannon: 
 Henry: 
 Trevor: 
