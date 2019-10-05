@@ -23,8 +23,11 @@ Trevor created delete, union, rename and product. Gannon refactored Dbms for eas
 
 ## Oct 2nd
 
+
 ## Oct 3rd
 Trevor developed psuedocode for the Condition object and for the evaluate function in ShuntingYard.java. Gannon implemented the skeleton code for Condition. Neil updated grammar by adding new lexer rules for shunting yard.   
 ## Oct 4th
 ### Final day of Phase 2
 Gannon and Neil implemented Condition object for shunting yard algorithm. Full team worked on unit testing and debugging delete, product, difference, update, show. Trevor fixed insert from relation.  
+
+## Team member contributions
