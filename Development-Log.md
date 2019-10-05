@@ -25,7 +25,7 @@ Trevor created union, rename and product. Gannon refactored Dbms for easier usag
 Gannon fixed merge conflicts and added unit tests for Dbms. Trevor added documentation and merged. Neil worked on ShuntingYard to implement post-fix stack. 
 
 ## Oct 3rd
-Trevor developed psuedocode for the Condition object and for the evaluate function in ShuntingYard.java.  Neil pushed fixed ShuntingYard. Gannon implemented the skeleton code for Condition in ShuntingYard. Neil also updated grammar by adding new lexer rules for shunting yard.
+Trevor developed psuedocode for the Condition object and for the evaluate function in ShuntingYard.  Neil pushed fixed ShuntingYard. Gannon implemented the skeleton code for Condition in ShuntingYard. Neil also updated grammar by adding new lexer rules for shunting yard.
 
 ## Oct 4th
 ### Final day of Phase 2
