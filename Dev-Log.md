@@ -1,6 +1,7 @@
 # Dev Log
 ## Sept 23rd
-Gannon created the project and setup the project and Git repository, added the ANTLR library
+### Phase 2 start at 11:59
+Gannon created the project and setup the project and Git repository, added the ANTLR library. 
 
 ## Sept 24th
 Gannon outlined basic grammar and added JUnit jar for unit testing.
@@ -12,10 +13,10 @@ Neil worked on implementing the full grammar and pushed batch 0. Gannon cleaned 
 Neil pushed updated grammar up to Batch 5.
 
 ## Sept 29th
-Neil pushed the completed grammar. Gannon removed unnecessary files and updated SQLBaseListener and Dbms. Trevor added basic tree structure to Dbms.
+Neil pushed the completed grammar. Gannon removed unnecessary files and updated SQLBaseListener and Dbms with objects and unit tests. Trevor added basic tree structure to Dbms. Gannon also created outlines for ShuntingYard and Condition classes. 
 
 ## Sept 30th
-
+Neil created a document to check progress. Trevor created createTable, insertFromRelation and insertFromValues functions in Dbms. Gannon merged branches and added documentation in Dbms. 
 ## Oct 1st
 
 ## Oct 2nd
@@ -23,7 +24,5 @@ Neil pushed the completed grammar. Gannon removed unnecessary files and updated 
 ## Oct 3rd
 Trevor developed psuedocode for the Condition object and for the evaluate function in ShuntingYard.java. Gannon implemented the skeleton code for Condition. Neil updated grammar by adding new lexer rules for shunting yard.   
 ## Oct 4th
-Final project work day.
-Gannon and Neil implemented Condition object for shunting yard algorithm. Gannon implemented delete & update.
-
-product, difference, show, fixed insert from relation. 
+### Final day of Phase 2
+Gannon and Neil implemented Condition object for shunting yard algorithm. Full team worked on unit testing and debugging delete, product, difference, update, show. Trevor fixed insert from relation.  
