@@ -24,4 +24,6 @@ Neil pushed the completed grammar. Gannon removed unnecessary files and updated 
 Trevor developed psuedocode for the Condition object and for the evaluate function in ShuntingYard.java. Gannon implemented the skeleton code for Condition. Neil updated grammar by adding new lexer rules for shunting yard.   
 ## Oct 4th
 Final project work day.
-Gannon and Neil implemented Condition object for shunting yard algorithm. delete, product, difference, update, show, fixed insert from relation. 
+Gannon and Neil implemented Condition object for shunting yard algorithm. Gannon implemented delete & update.
+
+product, difference, show, fixed insert from relation. 
