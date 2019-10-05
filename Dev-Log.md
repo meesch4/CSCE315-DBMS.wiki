@@ -19,7 +19,7 @@ Neil pushed the completed grammar. Gannon removed unnecessary files and updated 
 Neil created a document to check progress. Trevor created createTable, insertFromRelation and insertFromValues functions in Dbms. Gannon merged branches and added documentation in Dbms. 
 
 ## Oct 1st
-Trevor created delete, union, rename and product. Gannon refactored Dbms for easier usage. 
+Trevor created union, rename and product. Gannon refactored Dbms for easier usage. 
 
 ## Oct 2nd
 Gannon fixed merge conflicts and added unit tests for Dbms. Trevor added documentation and merged. Neil worked on ShuntingYard to implement post-fix stack. 
