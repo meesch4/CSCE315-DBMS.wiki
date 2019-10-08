@@ -31,6 +31,12 @@ Trevor developed psuedocode for the Condition object and for the evaluate functi
 ### Final day of Phase 2
 Gannon and Neil implemented Condition object for shunting yard algorithm. Neil added new lexer rules for parentheses. Full team worked on unit testing and debugging delete, product, difference, update, show functions. Trevor fixed insert from relation. Neil & Gannon wrote the development log. 
 
+## Oct 7th
+Neil updated the grammar to allow for white space in more places. Gannon worked on fixing the Condition object creation/parsing.
+
+## Oct 8th
+Gannon updated the BaseListener for the updated grammar and fixed the Condition object creation/parsing. Gannon also added more tests for insertFromRelation & delete. Gannon also fixed product modify table2's attribute indices by adding a copy constructor to Attribute.
+
 ## Team member contributions
 - **Neil**: Developed the grammar, ShuntingYard algorithm and authored development log. 
 - **Gannon**: Setup project & git repository, developed entirety of SqlBaseListener & Main, outlined major classes(IDbms/Dbms, Types, test classes), organized & reviewed major structural changes/additions(TableRootNode, RowNode, Attribute). Implemented converting ShuntingYard stack to Condition object. Implemented Update & Delete in Dbms. Authored development log. 
