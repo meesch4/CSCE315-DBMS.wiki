@@ -37,6 +37,13 @@ Neil updated the grammar to allow for white space in more places. Gannon worked 
 ## Oct 8th
 Gannon updated the BaseListener for the updated grammar and fixed the Condition object creation/parsing. Gannon also added more tests for insertFromRelation & delete. Gannon also fixed product modify table2's attribute indices by adding a copy constructor to Attribute.
 
+## Oct 9th 
+Phase 2 demo completed. Team meeting to discuss phase 3 deliverables. Henry and Neil will work on the front end development and Gannon and Trevor will work on the back end. Gannon added large data files to Github using LFT under scraper.inputs. 
+
+## Oct 10th 
+Neil drew mockup for the GUI design and began implementation. Gannon developed functionality to convert tables into .JSON formatted output. 
+
+
 ## Team member contributions
 - **Neil**: Developed the grammar, ShuntingYard algorithm and authored development log. 
 - **Gannon**: Setup project & git repository, developed entirety of SqlBaseListener & Main, outlined major classes(IDbms/Dbms, Types, test classes), organized & reviewed major structural changes/additions(TableRootNode, RowNode, Attribute). Implemented converting ShuntingYard stack to Condition object. Implemented Update & Delete in Dbms. Authored development log. 
