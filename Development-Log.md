@@ -41,7 +41,7 @@ Gannon updated the BaseListener for the updated grammar and fixed the Condition 
 Phase 2 demo completed. Team meeting to discuss phase 3 deliverables. Henry and Neil will work on the front end development and Gannon and Trevor will work on the back end. Gannon added large data files to Github using LFT under scraper.inputs. 
 
 ## Oct 10th 
-Neil drew mockup for the GUI design and began implementation. Gannon developed functionality to convert tables into .JSON formatted output. 
+Neil drew mockup for the GUI design and began implementation. Gannon developed functionality to convert tables into .JSON formatted output. Planning/psuedocode for how queries are handled is developed. 
 
 
 ## Team member contributions
