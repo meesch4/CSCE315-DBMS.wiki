@@ -46,6 +46,9 @@ Neil drew mockup for the GUI design and began implementation. Gannon developed f
 ## Oct 11th
 Gannon and Trevor discussed what tables needed to contain. Gannon outlined DataLoader for scraping. Neil and Henry designed the skeleton of the GUI.
 
+## Oct 13th
+Trevor wrote pseudocode for queries. Gannon wrote SqlExecutor for running Sql and implemented loading the Movies and Credits files into Table in the DataLoader class. 
+
 
 ## Team member contributions
 - **Neil**: Developed the grammar, ShuntingYard algorithm and authored development log. 
