@@ -49,6 +49,8 @@ Gannon and Trevor discussed what tables needed to contain. Gannon outlined DataL
 ## Oct 13th
 Trevor wrote pseudocode for queries. Gannon wrote SqlExecutor for running Sql and implemented loading the Movies and Credits files into Table in the DataLoader class. Trevor also refactored TableRootNode to store Attributes as a HashMap from a List. Gannon implemented open and close queries. Neil wrote the basic GUI outline and began implementing listeners for queries.
 
+## Oct 14th
+Gannon implemented passing arguments to custom SQL files.
 
 ## Team member contributions
 - **Neil**: Developed the grammar, ShuntingYard algorithm and authored development log. 
