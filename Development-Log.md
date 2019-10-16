@@ -53,7 +53,7 @@ Trevor wrote pseudocode for queries. Gannon wrote SqlExecutor for running Sql an
 Gannon implemented passing arguments to custom SQL files.
 
 ## Oct 15th 
-Henry added and tested action listeners. Neil and Henry began improving the GUI design.
+Henry added and tested action listeners. Neil and Henry began improving the GUI design. Neil began the final project report.
 
 ## Team member contributions
 - **Neil**: Developed the grammar, ShuntingYard algorithm and authored development log. 
