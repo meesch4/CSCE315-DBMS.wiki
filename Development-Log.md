@@ -47,13 +47,16 @@ Neil drew mockup for the GUI design and began implementation. Gannon developed f
 Gannon and Trevor discussed what tables needed to contain. Gannon outlined DataLoader for scraping. Neil and Henry designed the skeleton of the GUI.
 
 ## Oct 13th
-Trevor wrote pseudocode for queries. Gannon wrote SqlExecutor for running Sql and implemented loading the Movies and Credits files into Table in the DataLoader class. Trevor also refactored TableRootNode to store Attributes as a HashMap from a List. Gannon implemented open and close queries. Neil wrote the basic GUI outline and began implementing listeners for queries.
+Trevor wrote pseudocode for queries. Gannon wrote SqlExecutor for running Sql and implemented loading the Movies and Credits files into Table in the DataLoader class. Trevor also refactored TableRootNode to store Attributes as a HashMap from a List. Gannon implemented open and close Dbms functions. Neil wrote the basic GUI outline and began implementing listeners for queries.
 
 ## Oct 14th
 Gannon implemented passing arguments to custom SQL files.
 
 ## Oct 15th 
-Henry added and tested action listeners. Neil and Henry began improving the GUI design. Neil outlined the final project report.
+Henry added and tested action listeners. Neil and Henry began improving the GUI design. Neil outlined the final project report. Gannon implemented CoverRoles query.
+
+## Oct 16th
+Gannon worked on project report.
 
 ## Team member contributions
 - **Neil**: Developed the grammar, ShuntingYard algorithm and authored development log. 
