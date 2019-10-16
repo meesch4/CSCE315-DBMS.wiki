@@ -52,6 +52,9 @@ Trevor wrote pseudocode for queries. Gannon wrote SqlExecutor for running Sql an
 ## Oct 14th
 Gannon implemented passing arguments to custom SQL files.
 
+## Oct 15th 
+Henry added and tested action listeners. Neil and Henry began improving the GUI design.
+
 ## Team member contributions
 - **Neil**: Developed the grammar, ShuntingYard algorithm and authored development log. 
 - **Gannon**: Setup project & git repository, developed entirety of SqlBaseListener & Main, outlined major classes(IDbms/Dbms, Types, test classes), organized & reviewed major structural changes/additions(TableRootNode, RowNode, Attribute). Implemented converting ShuntingYard stack to Condition object. Implemented Update & Delete in Dbms. Authored development log. 
