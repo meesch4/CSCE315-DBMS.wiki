@@ -47,13 +47,13 @@ Neil drew mockup for the GUI design and began implementation. Gannon developed f
 Gannon and Trevor discussed what tables needed to contain. Gannon outlined DataLoader for scraping. Neil and Henry designed the skeleton of the GUI.
 
 ## Oct 13th
-Trevor wrote pseudocode for queries. Gannon wrote SqlExecutor for running Sql and implemented loading the Movies and Credits files into Table in the DataLoader class. Trevor also refactored TableRootNode to store Attributes as a HashMap from a List. Gannon implemented open and close Dbms functions. Neil wrote the basic GUI outline and began implementing listeners for queries.
+Trevor wrote pseudocode for queries. Gannon wrote SqlExecutor for running Sql and implemented loading the Movies and Credits files into Table in the DataLoader class. Trevor also refactored TableRootNode to store Attributes as a HashMap from a List. Gannon implemented open and close Dbms functions. Neil wrote the basic GUI outline.
 
 ## Oct 14th
-Gannon implemented passing arguments to custom SQL files.
+Gannon implemented passing arguments to custom SQL files. Henry made fixes to the GUI outline and began implementing listeners for queries — completed TypeCast listener. Henry also implemented the GUI input text field getters and setters for the TypeCast function.
 
 ## Oct 15th 
-Henry added and tested action listeners. Neil and Henry began improving the GUI design. Neil outlined the final project report. Gannon implemented CoverRoles query.
+Henry added and tested GUI action listeners and input text field getters and setters for all the remaining query functions. Neil and Henry began improving the GUI design. Neil outlined the final project report. Gannon implemented CoverRoles query.
 
 ## Oct 16th
 Gannon worked on project report. Neil refactored and added connectivity for the CoverRoles and BestAndWorst query to the GUI.
@@ -64,5 +64,5 @@ Trevor finished the typecastingQuery and constellationOfCoStarsQuery functions. 
 ## Team member contributions
 - **Neil**: Developed the grammar, ShuntingYard algorithm, GUI and authored development log. 
 - **Gannon**: Setup project & git repository, developed entirety of SqlBaseListener & Main, outlined major classes(IDbms/Dbms, Types, test classes), organized & reviewed major structural changes/additions(TableRootNode, RowNode, Attribute). Implemented converting ShuntingYard stack to Condition object. Implemented Update & Delete in Dbms. Authored development log. 
-- **Henry**: Implemented Show and GUI 
+- **Henry**: Implemented Show and GUI, and contributed to the development log.
 - **Trevor**: Implemented CreateTable, Insert From Relation & Value, Select, Product, Difference, Union, Projection. Outline Condition object & evaluate function. Created Attribute, TableRootNode, RowNode. 
