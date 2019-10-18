@@ -56,7 +56,10 @@ Gannon implemented passing arguments to custom SQL files.
 Henry added and tested action listeners. Neil and Henry began improving the GUI design. Neil outlined the final project report. Gannon implemented CoverRoles query.
 
 ## Oct 16th
-Gannon worked on project report.
+Gannon worked on project report. Neil refactored and added connectivity for the CoverRoles and BestAndWorst query to the GUI.
+
+## Oct 17th 
+Trevor finished the typecastingQuery and constellationOfCoStarsQuery functions. Neil added connectivity for both queries to the GUI. 
 
 ## Team member contributions
 - **Neil**: Developed the grammar, ShuntingYard algorithm and authored development log. 
