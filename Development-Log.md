@@ -59,10 +59,10 @@ Henry added and tested action listeners. Neil and Henry began improving the GUI 
 Gannon worked on project report. Neil refactored and added connectivity for the CoverRoles and BestAndWorst query to the GUI.
 
 ## Oct 17th 
-Trevor finished the typecastingQuery and constellationOfCoStarsQuery functions. Neil added connectivity for both queries to the GUI. 
+Trevor finished the typecastingQuery and constellationOfCoStarsQuery functions. Neil added connectivity for both queries to the GUI. Henry redesigned the GUI for improved aesthetics. Gannon, Trevor and Henry worked on the report. Gannon did extra testing and miscellaneous fixes. 
 
 ## Team member contributions
-- **Neil**: Developed the grammar, ShuntingYard algorithm and authored development log. 
+- **Neil**: Developed the grammar, ShuntingYard algorithm, GUI and authored development log. 
 - **Gannon**: Setup project & git repository, developed entirety of SqlBaseListener & Main, outlined major classes(IDbms/Dbms, Types, test classes), organized & reviewed major structural changes/additions(TableRootNode, RowNode, Attribute). Implemented converting ShuntingYard stack to Condition object. Implemented Update & Delete in Dbms. Authored development log. 
-- **Henry**: Implemented Show
+- **Henry**: Implemented Show and GUI 
 - **Trevor**: Implemented CreateTable, Insert From Relation & Value, Select, Product, Difference, Union, Projection. Outline Condition object & evaluate function. Created Attribute, TableRootNode, RowNode. 
